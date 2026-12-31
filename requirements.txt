@@ -1,0 +1,22 @@
+# Core runtime dependencies (local Windows & optional Colab Linux)
+# Note: Do NOT install both opencv-python and opencv-python-headless together.
+opencv-python>=4.9
+numpy>=1.26
+requests>=2.31
+pyyaml>=6.0
+
+# Face detection (custom YOLO face weights + training support)
+ultralytics>=8.3
+
+# Dual-core face recognition (ArcFace + FaceNet512)
+deepface>=0.0.93
+tf-keras>=2.16
+
+# Modern MediaPipe Tasks head-pose estimation (FaceLandmarker)
+mediapipe>=0.10.20
+
+# Web UI
+gradio>=5.0
+
+# Testing
+pytest>=8.0

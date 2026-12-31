@@ -1,0 +1,38 @@
+# Python / virtualenvs
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Model weights, datasets & caches
+*.pt
+*.onnx
+*.task
+*.h5
+*.zip
+models/
+datasets/
+data/
+runs/
+.cache/
+
+# Outputs, logs & scratch files
+outputs/
+*.csv
+sentinel_result*.jpg
+temp_*.jpg
+.gradio/
+inspect_nb.py
+output.txt
+scratch/
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

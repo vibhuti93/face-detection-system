@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "face-sentinel"
+version = "0.1.0"
+description = "Modular face detection, dual-core face verification, and head-pose estimation pipeline."
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "opencv-python>=4.9",
+    "numpy>=1.26",
+    "requests>=2.31",
+    "pyyaml>=6.0",
+    "ultralytics>=8.3",
+    "deepface>=0.0.93",
+    "tf-keras>=2.16",
+    "mediapipe>=0.10.20",
+    "gradio>=5.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-v"
